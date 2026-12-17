@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phishing Awareness Trainer — Training Simulation</title>
+<meta name="description" content="Interactive phishing awareness trainer with fictional training examples. Learn to spot sender spoofing, malicious links, urgency tactics and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="training-banner" role="banner">
+  <span class="banner-dot" aria-hidden="true"></span>
+  <strong>Training simulation — fictional examples.</strong>
+  <span>All brands, senders and links are invented (.example). Never enter real passwords here — there are none to enter.</span>
+</div>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#" id="brandHome" aria-label="Phishing Awareness Trainer home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2l8 3v6c0 5-3.5 9.3-8 11C7.5 20.3 4 16 4 11V5l8-3z" stroke="white" stroke-width="1.8"/><path d="M8.5 12l2.2 2.2L15.5 9.5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span><strong>Phishing Awareness</strong><small>Trainer</small></span>
+    </a>
+    <nav class="top-nav" aria-label="Main">
+      <button type="button" class="nav-btn is-active" data-view="trainer">Trainer</button>
+      <button type="button" class="nav-btn" data-view="guide">Red Flag Guide</button>
+      <button type="button" class="nav-btn" data-view="checklist">If You Clicked</button>
+    </nav>
+    <div class="best-chip" id="bestChip" aria-label="Best score">Best: —</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- TRAINER VIEW -->
+  <section id="view-trainer" class="view is-active" aria-labelledby="trainerHeading">
+    <!-- Start screen -->
+    <div id="startScreen" class="panel hero-panel">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Interactive Training Project · Cyber Awareness</p>
+          <h1 id="trainerHeading">Can you spot the phish<br><span class="grad">before it hooks you?</span></h1>
+          <p class="lead">Work through 10 inbox messages — a mix of phishing attempts and legitimate mail. Judge each one, tap the suspicious parts to name the red flags, and get instant explanations.</p>
+          <ul class="hero-points">
+            <li><strong>Judge:</strong> “Phishing — Report” or “Looks Legit”</li>
+            <li><strong>Inspect:</strong> tap sender, links, urgency lines, attachments &amp; greetings</li>
+            <li><strong>Learn:</strong> category breakdown + a “what to do if you clicked” checklist</li>
+          </ul>
+          <div class="hero-actions">
+            <button type="button" id="startBtn" class="btn btn-primary btn-lg">Start Training →</button>
+            <label class="toggle">
+              <input type="checkbox" id="shuffleToggle" checked>
+              <span>Shuffle questions</span>
+            </label>
+          </div>
+          <p class="muted small" id="bestLine">No completed run yet. Your best score will be saved on this device.</p>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="mock-mail">
+            <div class="mock-head"><span class="avatar">S</span><div><strong>SecureBank-Verify</strong><small>support@securebank-verify.example</small></div><span class="mock-tag">EXAMPLE</span></div>
+            <p class="mock-subject">Urgent: verify within 24 hours</p>
+            <p class="mock-body">Dear Customer, unusual activity was detected. Confirm now or your account will be closed…</p>
+            <div class="mock-flags"><span>Sender spoof</span><span>Urgency</span><span>Generic greeting</span></div>
+            <p class="mock-note">Hover / tap a link in the trainer to reveal its true destination.</p>
+          </div>
+          <div class="hero-stats">
+            <div><strong>10</strong><span>emails</span></div>
+            <div><strong>6</strong><span>red-flag types</span></div>
+            <div><strong>~5 min</strong><span>to complete</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="howto">
+        <div><span>1</span><strong>Read the email</strong><p>Check sender, subject, body and any attachment note.</p></div>
+        <div><span>2</span><strong>Tap red flags</strong><p>Click suspicious elements. Links reveal their real destination.</p></div>
+        <div><span>3</span><strong>Give your verdict</strong><p>Report phishing or mark it legit, then submit.</p></div>
+        <div><span>4</span><strong>Review &amp; improve</strong><p>See explanations and your category breakdown.</p></div>
+      </div>
+    </div>
+
+    <!-- Quiz screen -->
+    <div id="quizScreen" class="hidden">
+      <div class="quiz-top panel">
+        <div class="quiz-meta">
+          <div>
+            <p class="eyebrow" id="roundLabel">Email 1 of 10</p>
+            <h2 id="quizTitle">Inbox simulation</h2>
+          </div>
+          <div class="score-box">
+            <div><small>Score</small><strong id="liveScore">0</strong></div>
+            <div><small>Correct</small><strong id="liveCorrect">0 / 0</strong></div>
+            <button type="button" id="quitBtn" class="btn btn-ghost btn-sm">Exit</button>
+          </div>
+        </div>
+        <div class="progress" role="progressbar" aria-label="Training progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBarWrap">
+          <div id="progressBar"></div>
+        </div>
+        <p class="hint" id="hintText">Tip: tap any part of the email you find suspicious — sender, link, urgent wording, attachment, greeting — then choose a verdict and submit.</p>
+      </div>
+
+      <div class="quiz-layout">
+        <article class="email-card panel" aria-labelledby="emailSubject">
+          <div class="email-toolbar">
+            <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
+            <span class="toolbar-label">Inbox — Training Simulation</span>
+            <span class="toolbar-badge">FICTIONAL</span>
+          </div>
+          <div class="email-head">
+            <div class="sender-row">
+              <span class="avatar" id="senderAvatar" aria-hidden="true">S</span>
+              <div class="sender-info">
+                <button type="button" class="flag-el sender-el" id="senderEl" data-flag="sender" aria-pressed="false" title="Tap if the sender looks suspicious">
+                  <strong id="senderName"></strong>
+                  <span id="senderEmail" class="mono"></span>
+                </button>
+                <p class="email-meta"><span id="emailDate"></span> · To: you@workplace.example</p>
+              </div>
+            </div>
+            <h3 id="emailSubject"></h3>
+          </div>
+          <div class="email-body" id="emailBody"></div>
+          <div id="attachmentBar"></div>
+          <div class="link-reveal hidden" id="linkReveal" role="status" aria-live="polite"></div>
+          <div class="selected-bar">
+            <strong>Red flags you marked:</strong>
+            <span id="selectedList">None yet — tap suspicious parts above.</span>
+            <button type="button" id="clearFlagsBtn" class="btn btn-ghost btn-sm">Clear</button>
+          </div>
+        </article>
+
+        <aside class="verdict-panel panel" aria-labelledby="verdictHeading">
+          <h3 id="verdictHeading">Your verdict</h3>
+          <p class="muted">Choose one, mark any red flags in the email, then submit.</p>
+          <div class="verdict-btns" role="group" aria-label="Choose verdict">
+            <button type="button" id="verdictPhishing" class="verdict-btn danger" aria-pressed="false">
+              <span class="v-icon" aria-hidden="true">⚑</span>
+              <span><strong>Phishing — Report</strong><small>Block, report &amp; delete</small></span>
+            </button>
+            <button type="button" id="verdictLegit" class="verdict-btn safe" aria-pressed="false">
+              <span class="v-icon" aria-hidden="true">✓</span>
+              <span><strong>Looks Legit</strong><small>Expected &amp; trustworthy</small></span>
+            </button>
+          </div>
+          <div class="flag-legend">
+            <h4>What you can mark</h4>
+            <ul>
+              <li>Sender name / address</li>
+              <li>Links (hover or tap to reveal destination)</li>
+              <li>Urgent or threatening wording</li>
+              <li>Attachment mentions</li>
+              <li>Generic greetings &amp; odd requests</li>
+            </ul>
+          </div>
+          <button type="button" id="submitBtn" class="btn btn-primary btn-block" disabled>Submit Answer</button>
+          <p class="muted small">Scoring: +100 for the correct verdict, +25 per correct red flag, −10 per false flag.</p>
+        </aside>
+      </div>
+
+      <div id="feedbackPanel" class="panel feedback hidden" aria-live="polite"></div>
+    </div>
+
+    <!-- Results screen -->
+    <div id="resultsScreen" class="hidden">
+      <div class="panel results-hero">
+        <p class="eyebrow">Training complete</p>
+        <h2 id="resultGrade">Phishing Spotter</h2>
+        <p id="resultSummary" class="lead"></p>
+        <div class="result-stats">
+          <div><small>Final score</small><strong id="finalScore">0</strong></div>
+          <div><small>Verdicts correct</small><strong id="finalVerdicts">0 / 10</strong></div>
+          <div><small>Red flags spotted</small><strong id="finalFlags">0 / 0</strong></div>
+          <div><small>Best score</small><strong id="finalBest">—</strong></div>
+        </div>
+        <div class="hero-actions">
+          <button type="button" id="restartBtn" class="btn btn-primary btn-lg">↻ Restart (shuffled)</button>
+          <button type="button" id="reviewGuideBtn" class="btn btn-secondary btn-lg">Open Red Flag Guide</button>
+        </div>
+      </div>
+
+      <div class="results-grid">
+        <section class="panel" aria-labelledby="breakdownHeading">
+          <h3 id="breakdownHeading">Category breakdown</h3>
+          <p class="muted">How well you spotted each type of red flag across the phishing emails.</p>
+          <div id="breakdownList"></div>
+        </section>
+        <section class="panel" aria-labelledby="reviewHeading">
+          <h3 id="reviewHeading">Round-by-round review</h3>
+          <div id="reviewList"></div>
+        </section>
+      </div>
+
+      <section class="panel checklist-panel" aria-labelledby="clickedHeading">
+        <h3 id="clickedHeading">What to do if you clicked</h3>
+        <p class="muted">Tick each step as you read — in a real incident, do these immediately and tell your IT/security team.</p>
+        <div id="clickedChecklist"></div>
+      </section>
+    </div>
+  </section>
+
+  <!-- GUIDE VIEW -->
+  <section id="view-guide" class="view" aria-labelledby="guideHeading">
+    <div class="panel">
+      <p class="eyebrow">Learning Mode</p>
+      <h2 id="guideHeading">Red Flag Guide — 6 classic signs</h2>
+      <p class="lead">Keep this open while you train, or use it to teach a team. Each sign includes a fictional example taken from the quiz.</p>
+      <div id="guideGrid" class="guide-grid"></div>
+      <div class="guide-cta">
+        <button type="button" class="btn btn-primary" data-goto="trainer">Back to Trainer →</button>
+        <button type="button" class="btn btn-secondary" data-goto="checklist">What to do if you clicked</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHECKLIST VIEW -->
+  <section id="view-checklist" class="view" aria-labelledby="checklistHeading">
+    <div class="panel">
+      <p class="eyebrow">Incident Response Basics</p>
+      <h2 id="checklistHeading">What to do if you clicked</h2>
+      <p class="lead">Clicked a suspicious link or opened an attachment? Act fast — speed limits the damage. This is general guidance, not a substitute for your organisation’s security policy.</p>
+      <div id="standaloneChecklist"></div>
+      <div class="callout">
+        <strong>Golden rule:</strong> when in doubt, stop, don’t enter anything, and verify through a separate trusted channel — call the organisation on a number you already know, or ask IT. Never use contact details from the suspicious message itself.
+      </div>
+      <button type="button" class="btn btn-primary" data-goto="trainer">Back to Trainer →</button>
+    </div>
+  </section>
+</main>
+
+<footer class="footer wrap">
+  <p><strong>Phishing Awareness Trainer</strong> — interactive training project by Suryansh Thakur, based on phishing-awareness campaign work (Jan 2026–Present). All examples are fictional and use .example domains for safe training.</p>
+  <p class="muted small">No real brands are impersonated, no links leave this page, and no passwords are ever requested.</p>
+</footer>
+
+<div class="sr-only" aria-live="polite" id="liveRegion"></div>
+<script src="app.js"></script>
+</body>
+</html>
