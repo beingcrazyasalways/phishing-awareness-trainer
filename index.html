@@ -1,48 +1,61 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
 <meta charset="UTF-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https:; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Case File · Phishing Awareness Trainer — Workshop No. 3 | The Builder's Atlas</title>
-<meta name="description" content="Interactive phishing awareness trainer with fictional training examples. Learn to spot sender spoofing, malicious links, urgency tactics and more.">
+<title data-i18n-meta="meta.title">The Case File · Phishing Awareness Trainer — Workshop No. 3 | The Builder's Atlas</title>
+<meta name="description" data-i18n-meta="meta.description" content="Interactive phishing awareness trainer with fictional training examples. Learn to spot sender spoofing, malicious links, urgency tactics and more.">
+<link rel="canonical" href="https://beingcrazyasalways.github.io/phishing-awareness-trainer/">
+<link rel="alternate" hreflang="en" href="https://beingcrazyasalways.github.io/phishing-awareness-trainer/">
+<link rel="alternate" hreflang="ja" href="https://beingcrazyasalways.github.io/phishing-awareness-trainer/?lang=ja">
+<link rel="alternate" hreflang="x-default" href="https://beingcrazyasalways.github.io/phishing-awareness-trainer/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://beingcrazyasalways.github.io/phishing-awareness-trainer/">
+<meta property="og:title" data-i18n-meta="meta.ogTitle" content="The Case File · Phishing Awareness Trainer — Workshop No. 3">
+<meta property="og:description" data-i18n-meta="meta.ogDescription" content="Spot the phish before it hooks you — 10 fictional inbox messages with instant explanations.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" data-i18n-meta="meta.twTitle" content="The Case File · Phishing Awareness Trainer — Workshop No. 3">
+<meta name="twitter:description" data-i18n-meta="meta.twDescription" content="Spot the phish before it hooks you — 10 fictional inbox messages with instant explanations.">
+<script type="application/ld+json" id="ld-app">{"@context":"https://schema.org","@type":"WebApplication","name":"The Case File · Phishing Awareness Trainer","applicationCategory":"EducationalApplication","operatingSystem":"Web","inLanguage":"en","author":{"@type":"Person","name":"Suryansh Thakur"},"isPartOf":{"@type":"WebSite","name":"The Builder's Atlas"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800;900&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet" />
-<script src="theme-init.js?v=2"></script>
-<link rel="stylesheet" href="style.css?v=2">
+<script src="theme-init.js?v=3"></script>
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body class="workshop workshop-3">
 <div class="atlas-strip">
-    <a class="atlas-brand" rel="noopener noreferrer" href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects" aria-label="Back to The Builder's Atlas portfolio">
+    <a class="atlas-brand" rel="noopener noreferrer" href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects" data-i18n-attr="aria-label:common.backAtlasAria" aria-label="Back to The Builder's Atlas portfolio">
       <span class="compass" aria-hidden="true"><svg viewBox="0 0 40 40" focusable="false"><circle cx="20" cy="20" r="16.5"></circle><path d="M20 1.5v5M20 33.5v5M1.5 20h5M33.5 20h5"></path><text x="20" y="24.5" text-anchor="middle">ST</text></svg></span>
-      <span class="atlas-strip-text">Workshop No. 3 — a Suryansh Thakur build · Part of The Builder's Atlas</span>
+      <span class="atlas-strip-text" data-i18n="common.stripText">Workshop No. 3 — a Suryansh Thakur build · Part of The Builder's Atlas</span>
     </a>
     <span class="atlas-strip-actions">
-      <a class="atlas-back" rel="noopener noreferrer" href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects">← Back to the Atlas</a>
-      <button type="button" class="theme-toggle" id="atlasThemeToggle" aria-pressed="false">◐ Theme</button>
+      <a class="atlas-back" rel="noopener noreferrer" href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects" data-i18n="common.backAtlas">← Back to the Atlas</a>
+      <span class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:common.language"><button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button><button type="button" class="lang-btn" data-lang="ja" aria-pressed="false">日本語</button></span>
+      <button type="button" class="theme-toggle" id="atlasThemeToggle" aria-pressed="false" data-i18n="common.theme">◐ Theme</button>
     </span>
   </div>
 <div class="training-banner" role="banner">
   <span class="banner-dot" aria-hidden="true"></span>
-  <strong>Training simulation — fictional examples.</strong>
-  <span>All brands, senders and links are invented (.example). Never enter real passwords here — there are none to enter.</span>
+  <strong data-i18n="phish.bannerStrong">Training simulation — fictional examples.</strong>
+  <span data-i18n="phish.bannerText">All brands, senders and links are invented (.example). Never enter real passwords here — there are none to enter.</span>
 </div>
 
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a class="brand" href="#" id="brandHome" aria-label="Phishing Awareness Trainer home">
+    <a class="brand" href="#" id="brandHome" aria-label="Phishing Awareness Trainer home" data-i18n-attr="aria-label:phish.brandAria">
       <span class="brand-mark" aria-hidden="true">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2l8 3v6c0 5-3.5 9.3-8 11C7.5 20.3 4 16 4 11V5l8-3z" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 12l2.2 2.2L15.5 9.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </span>
-      <span><strong>Phishing Awareness</strong><small>Trainer</small></span>
+      <span><strong data-i18n="phish.brandStrong">Phishing Awareness</strong><small data-i18n="phish.brandSmall">Trainer</small></span>
     </a>
-    <nav class="top-nav" aria-label="Main">
-      <button type="button" class="nav-btn is-active" data-view="trainer">Trainer</button>
-      <button type="button" class="nav-btn" data-view="guide">Red Flag Guide</button>
-      <button type="button" class="nav-btn" data-view="checklist">If You Clicked</button>
+    <nav class="top-nav" aria-label="Main" data-i18n-attr="aria-label:phish.navAria">
+      <button type="button" class="nav-btn is-active" data-view="trainer" data-i18n="phish.navTrainer">Trainer</button>
+      <button type="button" class="nav-btn" data-view="guide" data-i18n="phish.navGuide">Red Flag Guide</button>
+      <button type="button" class="nav-btn" data-view="checklist" data-i18n="phish.navChecklist">If You Clicked</button>
     </nav>
-    <div class="best-chip" id="bestChip" aria-label="Best score">Best: —</div>
+    <div class="best-chip" id="bestChip" aria-label="Best score" data-i18n-attr="aria-label:phish.bestChipAria">Best: —</div>
   </div>
 </header>
 
@@ -54,48 +67,48 @@
       <div class="hero-grid">
         <div>
           <div class="case-head">
-        <span class="case-tab">Case File No. 3</span>
-        <span class="stamp-evidence" aria-hidden="true">Evidence</span>
-        <span class="case-meta">The Case File · Phishing Awareness Trainer · Fictional exhibits only (.example) · Zero credential fields</span>
+        <span class="case-tab" data-i18n="phish.caseTab">Case File No. 3</span>
+        <span class="stamp-evidence" aria-hidden="true" data-i18n="phish.stampEvidence">Evidence</span>
+        <span class="case-meta" data-i18n="phish.caseMeta">The Case File · Phishing Awareness Trainer · Fictional exhibits only (.example) · Zero credential fields</span>
         <span class="redacted-row" aria-hidden="true"><span class="redacted"></span><span class="redacted short"></span><span class="redacted"></span></span>
       </div>
-      <p class="eyebrow">Interactive Training Project · Cyber Awareness</p>
-          <h1 id="trainerHeading" class="stamp-title">Can you spot the phish<br><span class="grad">before it hooks you?</span></h1>
-          <p class="lead">Work through 10 inbox messages — a mix of phishing attempts and legitimate mail. Judge each one, tap the suspicious parts to name the red flags, and get instant explanations.</p>
+      <p class="eyebrow" data-i18n="phish.eyebrow">Interactive Training Project · Cyber Awareness</p>
+          <h1 id="trainerHeading" class="stamp-title" data-i18n-html="phish.h1">Can you spot the phish<br><span class="grad">before it hooks you?</span></h1>
+          <p class="lead" data-i18n="phish.lead">Work through 10 inbox messages — a mix of phishing attempts and legitimate mail. Judge each one, tap the suspicious parts to name the red flags, and get instant explanations.</p>
           <ul class="hero-points">
-            <li><strong>Judge:</strong> “Phishing — Report” or “Looks Legit”</li>
-            <li><strong>Inspect:</strong> tap sender, links, urgency lines, attachments &amp; greetings</li>
-            <li><strong>Learn:</strong> category breakdown + a “what to do if you clicked” checklist</li>
+            <li data-i18n-html="phish.point1"><strong>Judge:</strong> “Phishing — Report” or “Looks Legit”</li>
+            <li data-i18n-html="phish.point2"><strong>Inspect:</strong> tap sender, links, urgency lines, attachments &amp; greetings</li>
+            <li data-i18n-html="phish.point3"><strong>Learn:</strong> category breakdown + a “what to do if you clicked” checklist</li>
           </ul>
           <div class="hero-actions">
-            <button type="button" id="startBtn" class="btn btn-primary btn-lg">Start Training →</button>
+            <button type="button" id="startBtn" class="btn btn-primary btn-lg" data-i18n="phish.start">Start Training →</button>
             <label class="toggle">
               <input type="checkbox" id="shuffleToggle" checked>
-              <span>Shuffle questions</span>
+              <span data-i18n="phish.shuffle">Shuffle questions</span>
             </label>
           </div>
           <p class="muted small" id="bestLine">No completed run yet. Your best score will be saved on this device.</p>
         </div>
         <div class="hero-card" aria-hidden="true">
           <div class="mock-mail">
-            <div class="mock-head"><span class="avatar">S</span><div><strong>SecureBank-Verify</strong><small>support@securebank-verify.example</small></div><span class="mock-tag">EXAMPLE</span></div>
-            <p class="mock-subject">Urgent: verify within 24 hours</p>
-            <p class="mock-body">Dear Customer, unusual activity was detected. Confirm now or your account will be closed…</p>
-            <div class="mock-flags"><span>Sender spoof</span><span>Urgency</span><span>Generic greeting</span></div>
-            <p class="mock-note">Hover / tap a link in the trainer to reveal its true destination.</p>
+            <div class="mock-head"><span class="avatar">S</span><div><strong>SecureBank-Verify</strong><small>support@securebank-verify.example</small></div><span class="mock-tag" data-i18n="phish.mockTag">EXAMPLE</span></div>
+            <p class="mock-subject" data-i18n="phish.mockSubject">Urgent: verify within 24 hours</p>
+            <p class="mock-body" data-i18n="phish.mockBody">Dear Customer, unusual activity was detected. Confirm now or your account will be closed…</p>
+            <div class="mock-flags"><span data-i18n="phish.mockFlag1">Sender spoof</span><span data-i18n="phish.mockFlag2">Urgency</span><span data-i18n="phish.mockFlag3">Generic greeting</span></div>
+            <p class="mock-note" data-i18n="phish.mockNote">Hover / tap a link in the trainer to reveal its true destination.</p>
           </div>
           <div class="hero-stats">
-            <div><strong>10</strong><span>emails</span></div>
-            <div><strong>6</strong><span>red-flag types</span></div>
-            <div><strong>~5 min</strong><span>to complete</span></div>
+            <div><strong>10</strong><span data-i18n="phish.statEmails">emails</span></div>
+            <div><strong>6</strong><span data-i18n="phish.statFlags">red-flag types</span></div>
+            <div><strong>~5 min</strong><span data-i18n="phish.statTime">to complete</span></div>
           </div>
         </div>
       </div>
       <div class="howto">
-        <div><span>1</span><strong>Read the email</strong><p>Check sender, subject, body and any attachment note.</p></div>
-        <div><span>2</span><strong>Tap red flags</strong><p>Click suspicious elements. Links reveal their real destination.</p></div>
-        <div><span>3</span><strong>Give your verdict</strong><p>Report phishing or mark it legit, then submit.</p></div>
-        <div><span>4</span><strong>Review &amp; improve</strong><p>See explanations and your category breakdown.</p></div>
+        <div><span>1</span><strong data-i18n="phish.howto1Title">Read the email</strong><p data-i18n="phish.howto1Body">Check sender, subject, body and any attachment note.</p></div>
+        <div><span>2</span><strong data-i18n="phish.howto2Title">Tap red flags</strong><p data-i18n="phish.howto2Body">Click suspicious elements. Links reveal their real destination.</p></div>
+        <div><span>3</span><strong data-i18n="phish.howto3Title">Give your verdict</strong><p data-i18n="phish.howto3Body">Report phishing or mark it legit, then submit.</p></div>
+        <div><span>4</span><strong data-i18n="phish.howto4Title">Review &amp; improve</strong><p data-i18n="phish.howto4Body">See explanations and your category breakdown.</p></div>
       </div>
     </div>
 
@@ -105,36 +118,36 @@
         <div class="quiz-meta">
           <div>
             <p class="eyebrow" id="roundLabel">Email 1 of 10</p>
-            <h2 id="quizTitle">Inbox simulation</h2>
+            <h2 id="quizTitle" data-i18n="phish.quizTitle">Inbox simulation</h2>
           </div>
           <div class="score-box">
-            <div><small>Score</small><strong id="liveScore">0</strong></div>
-            <div><small>Correct</small><strong id="liveCorrect">0 / 0</strong></div>
-            <button type="button" id="quitBtn" class="btn btn-ghost btn-sm">Exit</button>
+            <div><small data-i18n="phish.scoreLabel">Score</small><strong id="liveScore">0</strong></div>
+            <div><small data-i18n="phish.correctLabel">Correct</small><strong id="liveCorrect">0 / 0</strong></div>
+            <button type="button" id="quitBtn" class="btn btn-ghost btn-sm" data-i18n="phish.quit">Exit</button>
           </div>
         </div>
-        <div class="progress" role="progressbar" aria-label="Training progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBarWrap">
+        <div class="progress" role="progressbar" aria-label="Training progress" data-i18n-attr="aria-label:phish.progressAria" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBarWrap">
           <div id="progressBar"></div>
         </div>
-        <p class="hint" id="hintText">Tip: tap any part of the email you find suspicious — sender, link, urgent wording, attachment, greeting — then choose a verdict and submit.</p>
+        <p class="hint" id="hintText" data-i18n="phish.hint">Tip: tap any part of the email you find suspicious — sender, link, urgent wording, attachment, greeting — then choose a verdict and submit.</p>
       </div>
 
       <div class="quiz-layout">
         <article class="email-card panel" aria-labelledby="emailSubject">
           <div class="email-toolbar">
             <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
-            <span class="toolbar-label">Inbox — Training Simulation</span>
-            <span class="toolbar-badge">FICTIONAL · EVIDENCE</span>
+            <span class="toolbar-label" data-i18n="phish.toolbarLabel">Inbox — Training Simulation</span>
+            <span class="toolbar-badge" data-i18n="phish.toolbarBadge">FICTIONAL · EVIDENCE</span>
           </div>
           <div class="email-head">
             <div class="sender-row">
               <span class="avatar" id="senderAvatar" aria-hidden="true">S</span>
               <div class="sender-info">
-                <button type="button" class="flag-el sender-el" id="senderEl" data-flag="sender" aria-pressed="false" title="Tap if the sender looks suspicious">
+                <button type="button" class="flag-el sender-el" id="senderEl" data-flag="sender" aria-pressed="false" title="Tap if the sender looks suspicious" data-i18n-attr="title:phish.senderTitle">
                   <strong id="senderName"></strong>
                   <span id="senderEmail" class="mono"></span>
                 </button>
-                <p class="email-meta"><span id="emailDate"></span> · To: you@workplace.example</p>
+                <p class="email-meta"><span id="emailDate"></span> · <span data-i18n="phish.toLine">To: you@workplace.example</span></p>
               </div>
             </div>
             <h3 id="emailSubject"></h3>
@@ -143,37 +156,37 @@
           <div id="attachmentBar"></div>
           <div class="link-reveal hidden" id="linkReveal" role="status" aria-live="polite"></div>
           <div class="selected-bar">
-            <strong>Red flags you marked:</strong>
+            <strong data-i18n="phish.selectedStrong">Red flags you marked:</strong>
             <span id="selectedList">None yet — tap suspicious parts above.</span>
-            <button type="button" id="clearFlagsBtn" class="btn btn-ghost btn-sm">Clear</button>
+            <button type="button" id="clearFlagsBtn" class="btn btn-ghost btn-sm" data-i18n="phish.clear">Clear</button>
           </div>
         </article>
 
         <aside class="verdict-panel panel" aria-labelledby="verdictHeading">
-          <h3 id="verdictHeading">Your verdict</h3>
-          <p class="muted">Choose one, mark any red flags in the email, then submit.</p>
-          <div class="verdict-btns" role="group" aria-label="Choose verdict">
+          <h3 id="verdictHeading" data-i18n="phish.verdictHeading">Your verdict</h3>
+          <p class="muted" data-i18n="phish.verdictSub">Choose one, mark any red flags in the email, then submit.</p>
+          <div class="verdict-btns" role="group" aria-label="Choose verdict" data-i18n-attr="aria-label:phish.verdictGroupAria">
             <button type="button" id="verdictPhishing" class="verdict-btn danger" aria-pressed="false">
               <span class="v-icon" aria-hidden="true">⚑</span>
-              <span><strong>Phishing — Report</strong><small>Block, report &amp; delete</small></span>
+              <span><strong data-i18n="phish.vPhishStrong">Phishing — Report</strong><small data-i18n="phish.vPhishSmall">Block, report &amp; delete</small></span>
             </button>
             <button type="button" id="verdictLegit" class="verdict-btn safe" aria-pressed="false">
               <span class="v-icon" aria-hidden="true">✓</span>
-              <span><strong>Looks Legit</strong><small>Expected &amp; trustworthy</small></span>
+              <span><strong data-i18n="phish.vLegitStrong">Looks Legit</strong><small data-i18n="phish.vLegitSmall">Expected &amp; trustworthy</small></span>
             </button>
           </div>
           <div class="flag-legend">
-            <h4>What you can mark</h4>
+            <h4 data-i18n="phish.legendTitle">What you can mark</h4>
             <ul>
-              <li>Sender name / address</li>
-              <li>Links (hover or tap to reveal destination)</li>
-              <li>Urgent or threatening wording</li>
-              <li>Attachment mentions</li>
-              <li>Generic greetings &amp; odd requests</li>
+              <li data-i18n="phish.legend1">Sender name / address</li>
+              <li data-i18n="phish.legend2">Links (hover or tap to reveal destination)</li>
+              <li data-i18n="phish.legend3">Urgent or threatening wording</li>
+              <li data-i18n="phish.legend4">Attachment mentions</li>
+              <li data-i18n="phish.legend5">Generic greetings &amp; odd requests</li>
             </ul>
           </div>
-          <button type="button" id="submitBtn" class="btn btn-primary btn-block" disabled>Submit Answer</button>
-          <p class="muted small">Scoring: +100 for the correct verdict, +25 per correct red flag, −10 per false flag.</p>
+          <button type="button" id="submitBtn" class="btn btn-primary btn-block" disabled data-i18n="phish.submit">Submit Answer</button>
+          <p class="muted small" data-i18n="phish.scoringNote">Scoring: +100 for the correct verdict, +25 per correct red flag, −10 per false flag.</p>
         </aside>
       </div>
 
@@ -183,36 +196,36 @@
     <!-- Results screen -->
     <div id="resultsScreen" class="hidden">
       <div class="panel results-hero">
-        <p class="eyebrow">Training complete</p>
+        <p class="eyebrow" data-i18n="phish.completeEyebrow">Training complete</p>
         <h2 id="resultGrade">Phishing Spotter</h2>
         <p id="resultSummary" class="lead"></p>
         <div class="result-stats">
-          <div><small>Final score</small><strong id="finalScore">0</strong></div>
-          <div><small>Verdicts correct</small><strong id="finalVerdicts">0 / 10</strong></div>
-          <div><small>Red flags spotted</small><strong id="finalFlags">0 / 0</strong></div>
-          <div><small>Best score</small><strong id="finalBest">—</strong></div>
+          <div><small data-i18n="phish.statFinal">Final score</small><strong id="finalScore">0</strong></div>
+          <div><small data-i18n="phish.statVerdicts">Verdicts correct</small><strong id="finalVerdicts">0 / 10</strong></div>
+          <div><small data-i18n="phish.statFlagsSpotted">Red flags spotted</small><strong id="finalFlags">0 / 0</strong></div>
+          <div><small data-i18n="phish.statBest">Best score</small><strong id="finalBest">—</strong></div>
         </div>
         <div class="hero-actions">
-          <button type="button" id="restartBtn" class="btn btn-primary btn-lg">↻ Restart (shuffled)</button>
-          <button type="button" id="reviewGuideBtn" class="btn btn-secondary btn-lg">Open Red Flag Guide</button>
+          <button type="button" id="restartBtn" class="btn btn-primary btn-lg" data-i18n="phish.restart">↻ Restart (shuffled)</button>
+          <button type="button" id="reviewGuideBtn" class="btn btn-secondary btn-lg" data-i18n="phish.openGuide">Open Red Flag Guide</button>
         </div>
       </div>
 
       <div class="results-grid">
         <section class="panel" aria-labelledby="breakdownHeading">
-          <h3 id="breakdownHeading">Category breakdown</h3>
-          <p class="muted">How well you spotted each type of red flag across the phishing emails.</p>
+          <h3 id="breakdownHeading" data-i18n="phish.breakdownHeading">Category breakdown</h3>
+          <p class="muted" data-i18n="phish.breakdownSub">How well you spotted each type of red flag across the phishing emails.</p>
           <div id="breakdownList"></div>
         </section>
         <section class="panel" aria-labelledby="reviewHeading">
-          <h3 id="reviewHeading">Round-by-round review</h3>
+          <h3 id="reviewHeading" data-i18n="phish.reviewHeading">Round-by-round review</h3>
           <div id="reviewList"></div>
         </section>
       </div>
 
       <section class="panel checklist-panel" aria-labelledby="clickedHeading">
-        <h3 id="clickedHeading">What to do if you clicked</h3>
-        <p class="muted">Tick each step as you read — in a real incident, do these immediately and tell your IT/security team.</p>
+        <h3 id="clickedHeading" data-i18n="phish.clickedHeading">What to do if you clicked</h3>
+        <p class="muted" data-i18n="phish.clickedSub">Tick each step as you read — in a real incident, do these immediately and tell your IT/security team.</p>
         <div id="clickedChecklist"></div>
       </section>
     </div>
@@ -221,13 +234,13 @@
   <!-- GUIDE VIEW -->
   <section id="view-guide" class="view" aria-labelledby="guideHeading">
     <div class="panel">
-      <p class="eyebrow">Learning Mode</p>
-      <h2 id="guideHeading">Red Flag Guide — 6 classic signs</h2>
-      <p class="lead">Keep this open while you train, or use it to teach a team. Each sign includes a fictional example taken from the quiz.</p>
+      <p class="eyebrow" data-i18n="phish.guideEyebrow">Learning Mode</p>
+      <h2 id="guideHeading" data-i18n="phish.guideHeading">Red Flag Guide — 6 classic signs</h2>
+      <p class="lead" data-i18n="phish.guideLead">Keep this open while you train, or use it to teach a team. Each sign includes a fictional example taken from the quiz.</p>
       <div id="guideGrid" class="guide-grid"></div>
       <div class="guide-cta">
-        <button type="button" class="btn btn-primary" data-goto="trainer">Back to Trainer →</button>
-        <button type="button" class="btn btn-secondary" data-goto="checklist">What to do if you clicked</button>
+        <button type="button" class="btn btn-primary" data-goto="trainer" data-i18n="phish.backTrainer">Back to Trainer →</button>
+        <button type="button" class="btn btn-secondary" data-goto="checklist" data-i18n="phish.gotoChecklist">What to do if you clicked</button>
       </div>
     </div>
   </section>
@@ -235,30 +248,31 @@
   <!-- CHECKLIST VIEW -->
   <section id="view-checklist" class="view" aria-labelledby="checklistHeading">
     <div class="panel">
-      <p class="eyebrow">Incident Response Basics</p>
-      <h2 id="checklistHeading">What to do if you clicked</h2>
-      <p class="lead">Clicked a suspicious link or opened an attachment? Act fast — speed limits the damage. This is general guidance, not a substitute for your organisation’s security policy.</p>
+      <p class="eyebrow" data-i18n="phish.checkEyebrow">Incident Response Basics</p>
+      <h2 id="checklistHeading" data-i18n="phish.clickedHeading">What to do if you clicked</h2>
+      <p class="lead" data-i18n="phish.checkLead">Clicked a suspicious link or opened an attachment? Act fast — speed limits the damage. This is general guidance, not a substitute for your organisation’s security policy.</p>
       <div id="standaloneChecklist"></div>
-      <div class="callout">
+      <div class="callout" data-i18n-html="phish.golden">
         <strong>Golden rule:</strong> when in doubt, stop, don’t enter anything, and verify through a separate trusted channel — call the organisation on a number you already know, or ask IT. Never use contact details from the suspicious message itself.
       </div>
-      <button type="button" class="btn btn-primary" data-goto="trainer">Back to Trainer →</button>
+      <button type="button" class="btn btn-primary" data-goto="trainer" data-i18n="phish.backTrainer">Back to Trainer →</button>
     </div>
   </section>
 </main>
 
 <footer class="footer wrap">
-  <p><strong>Phishing Awareness Trainer</strong> — interactive training project by Suryansh Thakur, based on phishing-awareness campaign work (Jan 2026–Present). All examples are fictional and use .example domains for safe training.</p>
-  <p class="muted small">No real brands are impersonated, no links leave this page, and no passwords are ever requested.</p>
+  <p data-i18n-html="phish.footer1"><strong>Phishing Awareness Trainer</strong> — interactive training project by Suryansh Thakur, based on phishing-awareness campaign work (Jan 2026–Present). All examples are fictional and use .example domains for safe training.</p>
+  <p class="muted small" data-i18n="phish.footer2">No real brands are impersonated, no links leave this page, and no passwords are ever requested.</p>
 </footer>
 
 <div class="sr-only" aria-live="polite" id="liveRegion"></div>
 <footer class="atlas-footer">
-    <p class="atlas-footer-main">Built by Suryansh Thakur — front-end demo, runs entirely in your browser. Part of The Builder's Atlas.</p>
-    <p class="atlas-links"><a rel="noopener noreferrer" href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects">Portfolio — The Builder's Atlas</a> · <a rel="noopener noreferrer" href="https://github.com/beingcrazyasalways/phishing-awareness-trainer">GitHub repository</a></p>
-    <p class="palette-dots" aria-label="Palette: Ink Black #0B0C0E, Bone #EDE9E1, Signal Clay #D95F4B (dark) / #B84A38 (light)"><span class="dot-swatch sw-bg" title="Ink Black #0B0C0E / Paper #FAF8F3"></span><span class="dot-swatch sw-text" title="Bone #EDE9E1 / Ink #17181A"></span><span class="dot-swatch sw-accent" title="Signal Clay dark #D95F4B"></span><span class="dot-swatch sw-accent-text" title="Signal Clay light #B84A38"></span><span class="palette-note">Signal Clay · Midnight / Daylight Atlas</span></p>
+    <p class="atlas-footer-main" data-i18n="common.footerMain">Built by Suryansh Thakur — front-end demo, runs entirely in your browser. Part of The Builder's Atlas.</p>
+    <p class="atlas-links"><a rel="noopener noreferrer" href="https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects" data-i18n="common.footerPortfolio">Portfolio — The Builder's Atlas</a> · <a rel="noopener noreferrer" href="https://github.com/beingcrazyasalways/phishing-awareness-trainer" data-i18n="common.footerGithub">GitHub repository</a></p>
+    <p class="palette-dots" aria-label="Palette: Ink Black #0B0C0E, Bone #EDE9E1, Signal Clay #D95F4B (dark) / #B84A38 (light)" data-i18n-attr="aria-label:common.paletteAria"><span class="dot-swatch sw-bg" title="Ink Black #0B0C0E / Paper #FAF8F3" data-i18n-attr="title:common.swatchBg"></span><span class="dot-swatch sw-text" title="Bone #EDE9E1 / Ink #17181A" data-i18n-attr="title:common.swatchText"></span><span class="dot-swatch sw-accent" title="Signal Clay dark #D95F4B" data-i18n-attr="title:common.swatchAccent"></span><span class="dot-swatch sw-accent-text" title="Signal Clay light #B84A38" data-i18n-attr="title:common.swatchAccentText"></span><span class="palette-note" data-i18n="common.paletteNote">Signal Clay · Midnight / Daylight Atlas</span></p>
   </footer>
 
-  <script src="app.js?v=2"></script>
+  <script src="i18n.js?v=3"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>

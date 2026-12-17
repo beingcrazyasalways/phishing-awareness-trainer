@@ -6,6 +6,8 @@ An interactive, browser-based training simulator that teaches people to recognis
 
 > **Training simulation — fictional examples.** Every brand, sender and link in this project is invented and uses `.example` domains. Nothing here impersonates a real organisation, no link leaves the page, and there are no password or credential fields anywhere. A persistent training banner stays on screen throughout.
 
+> **Languages / 言語:** This trainer is bilingual — use the **EN / 日本語** switcher in the Atlas strip, or open it with `?lang=ja` (English: `?lang=en`). The choice is remembered on this device (`localStorage` key `atlas-lang`). All 10 training emails, red-flag explanations, the guide, checklists and results have parallel Japanese content keyed to the same email/flag ids; scoring, grades and your saved best score behave identically in both languages. / このトレーナーは英語・日本語の2言語対応です。アトラスストリップの **EN / 日本語** スイッチャー、または `?lang=ja` で開いてください（英語は `?lang=en`）。選択はこのデバイスに保存されます（`localStorage` の `atlas-lang`）。10件すべてのトレーニングメール、危険信号の解説、ガイド、チェックリスト、結果には、同じメール／フラグIDに対応する日本語コンテンツがあります。スコア計算、グレード、保存されたベストスコアは両言語で同一に動作します。
+
 ## Workshop identity & palette
 
 - **Workshop:** No. 3 — The Case File · Phishing Awareness Trainer
