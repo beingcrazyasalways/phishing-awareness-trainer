@@ -1,5 +1,12 @@
 # The Case File — Phishing Awareness Trainer (Workshop No. 3)
 
+[![Live demo](https://img.shields.io/badge/Live%20demo-Open%20now-E9A13B?style=flat-square)](https://beingcrazyasalways.github.io/phishing-awareness-trainer/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE) ![Last commit](https://img.shields.io/github/last-commit/beingcrazyasalways/phishing-awareness-trainer?style=flat-square)
+
+**▶ Try it live:** https://beingcrazyasalways.github.io/phishing-awareness-trainer/ — no install, runs in your browser.
+
+![Phishing Awareness Trainer screenshot](docs/screenshot.webp)
+
+
 **Part of [The Builder's Atlas](https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects)** — Suryansh Thakur's playable portfolio. Workshop No. 3 of 8.
 
 An interactive, browser-based training simulator that teaches people to recognise and report phishing emails — using only clearly fictional examples. In the Atlas it is **The Case File**: a detective dossier with folder-tab navigation, redacted bars, EVIDENCE stamps, and typewriter labels on dark panels.
@@ -102,3 +109,14 @@ This is a **defensive training tool**. All examples use invented brands (e.g. "S
 ## Author
 
 **Suryansh Thakur** — B.Tech Computer Science & Engineering (Cyber Security), Lovely Professional University. Portfolio project based on phishing-awareness campaign work (Jan 2026 – Present). Part of [The Builder's Atlas](https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects).
+
+## Engineering notes
+
+- Scenarios are scored per red-flag category, with a computed maximum score so results stay comparable across shuffled rounds.
+- Scenario order is shuffled per attempt; best score persists locally so repeat players can track improvement.
+- Feedback is announced through an aria-live region, keeping the trainer usable with a screen reader.
+- Email content is localised through a display layer (`locEmail`) while scoring keys stay canonical.
+
+## Licence
+
+MIT — see [LICENSE](LICENSE). Built by [Suryansh Thakur](https://github.com/beingcrazyasalways) as part of [The Builder's Atlas](https://beingcrazyasalways.github.io/Suryansh-Portfolio/).
